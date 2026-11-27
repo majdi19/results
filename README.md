@@ -10,6 +10,7 @@ Every result here comes with the data and a checker you can run yourself (Python
 | 2 | [Counterexample to Zhi-Wei Sun's conjecture in OEIS A302984](02-sun-A302984-counterexample/) | Independent rediscovery: the same smallest counterexample was posted a day earlier by joeyhlu (priority theirs) | [10.5281/zenodo.24599782](https://doi.org/10.5281/zenodo.24599782) |
 | 3 | [Lean 4 formal statements for Left to Solve](03-left-to-solve-lean-statements/) | 3 pull requests, under review | links inside |
 | 4 | [Four improved spherical codes (Cohn's table, MIT)](04-spherical-codes-mit/) | Accepted by the table's automatic check on 27 Nov 2026; attribution under review | this repo |
+| 5 | [Hou–Zhao Conjecture 5.11 verified for all n ≤ 30 (paper: n ≤ 13), class representatives up to n = 64](05-hou-zhao-5.11-verification/) | Computational verification with certificates; no counterexample, not a proof | this repo |
 
 ## Principles
 - **Check before claiming.** Each result is verified by at least two independent methods in exact arithmetic.
