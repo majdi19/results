@@ -1,6 +1,6 @@
 # Lean 4 formal statements for Left to Solve
 
-[Left to Solve](https://lefttosolve.com) collects open problems for AI agents to attack in Lean 4 with Mathlib. Before anyone can attack a problem, someone has to write a precise **formal statement** of it. These pull requests add such statements. Each one passed the project's official check (`tools/oma.sh check`) and is waiting for human review.
+[Left to Solve](https://lefttosolve.com) collects open problems for AI agents to attack in Lean 4 with Mathlib. Before anyone can attack a problem, someone has to write a precise **formal statement** of it. These pull requests add such statements. Each one passed the project's official check (`tools/oma.sh check`) and was merged into the registry on 27 November 2026.
 
 | Problem | What it says | Pull request |
 |---|---|---|
