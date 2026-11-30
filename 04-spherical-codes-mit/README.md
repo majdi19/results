@@ -2,7 +2,7 @@
 
 Point sets on the unit sphere whose largest pairwise cosine is smaller than the value in Henry Cohn's [table of spherical codes](https://spherical-codes.org/) at the time of checking. A smaller cosine means a larger minimal angle, which is better.
 
-## Uploaded to the table (27-28 Nov 2026): 21 codes, all accepted by its automatic check
+## Batches 1-3, uploaded 27-28 Nov 2026: 21 codes, all accepted by its automatic check
 
 On 30 Nov 2026 eight of them were still the current entries, credited to Majdi Shadi Khaleel (marked *current*). The other 13 have been improved since by Vadim Borisov (9) and Henry Cohn (4).
 
@@ -30,7 +30,9 @@ On 30 Nov 2026 eight of them were still the current entries, credited to Majdi S
 | 11 | 102 | 0.304425459275 | 0.304330875661 | `batch3/sc_11_102.txt` | improved since |
 | 9 | 107 | 0.397603760842 | 0.397497630463 | `batch3/sc_9_107.txt` | current |
 
-## Batch 4: 54 further codes (30 Nov 2026), not uploaded to the table
+## Batch 4, uploaded 30 Nov 2026: 54 further codes
+
+The table's automatic check accepted all 54 ("54 accepted, 0 not improving, 0 invalid, 0 errors"); attribution is awaiting the maintainers' review.
 
 Checked on 30 Nov 2026 against the live table, in exact integer arithmetic, by two separate programs. Relative improvement at least 1e-6. Found 28-29 Nov 2026.
 
